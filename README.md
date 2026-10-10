@@ -1,5 +1,3 @@
-<!--God I fucking love glazing myself, not like a doughnut, that would get me arrested. -->
-
 # About Me
 
 Hey I'm Ben, I work on stuff, you can contact me via my [Discord](https://discord.com/users/446193192409366548) or [email me](mailto:ben@windowlicker.org)
